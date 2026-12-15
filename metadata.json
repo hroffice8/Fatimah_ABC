@@ -1,0 +1,6 @@
+{
+  "name": "Barnomala & ABC Color Studio",
+  "description": "An interactive bilingual Bengali and English alphabet and numbers nursery studio with dynamic color-changing keystrokes, teacher voice pronunciation, multi-word picture cards, guided nursery tutor, and animated sticker rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
